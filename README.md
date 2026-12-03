@@ -9,4 +9,4 @@ I evaluate AI model outputs, write technical guides and run Web3 infrastructure.
 
 Based in Lagos, Nigeria. Open to remote AI evaluation and technical writing work.
 
-[LinkedIn](https://www.linkedin.com/in/orjiewulu-chinonso-7a3288171/)
+[LinkedIn](https://www.linkedin.com/in/orjiewuluchinonso)
